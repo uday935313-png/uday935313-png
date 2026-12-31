@@ -102,12 +102,4 @@ class UdayKiran:
 <p align="center"><b>AI, data and hardware</b><br/><img src="https://skillicons.dev/icons?i=opencv,sklearn,raspberrypi&theme=dark" alt="OpenCV, scikit-learn, Raspberry Pi"/></p>
 <p align="center"><b>Web, databases and tools</b><br/><img src="https://skillicons.dev/icons?i=flask,fastapi,react,nextjs,tailwind,postgres,sqlite,docker,git&theme=dark" alt="Flask, FastAPI, React, Next.js, Tailwind CSS, PostgreSQL, SQLite, Docker, Git"/></p>
 
----
-
-### 📈 GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=uday935313-png&theme=dark&hide_border=true&background=0D1117&ring=F5B81C&fire=F5B81C&currStreakLabel=F5B81C" alt="GitHub streak"/>
-</p>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14342b,50:1f5a45,100:f5b81c&height=110&section=footer" alt=""/>
