@@ -112,8 +112,9 @@ class UdayKiran:
 
 ### 🧠 Tech stack
 
-<p align="center"><b>Languages</b><br/><img src="https://skillicons.dev/icons?i=python,ts,js&theme=dark" alt="Python, TypeScript, JavaScript"/></p>
-<p align="center"><b>AI, data and hardware</b><br/><img src="https://skillicons.dev/icons?i=opencv,sklearn,raspberrypi,arduino&theme=dark" alt="OpenCV, scikit-learn, Raspberry Pi, Arduino"/></p>
-<p align="center"><b>Web, databases and tools</b><br/><img src="https://skillicons.dev/icons?i=flask,fastapi,react,nextjs,tailwind,postgres,sqlite,docker,git&theme=dark" alt="Flask, FastAPI, React, Next.js, Tailwind CSS, PostgreSQL, SQLite, Docker, Git"/></p>
+<p align="center"><b>Backend and data</b><br/><img src="https://skillicons.dev/icons?i=py,fastapi,flask,postgres,sqlite,redis,docker,git&theme=dark" alt="Python, FastAPI, Flask, PostgreSQL, SQLite, Redis, Docker, Git"/></p>
+<p align="center"><b>Frontend</b><br/><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS"/></p>
+<p align="center"><b>Data science and computer vision</b><br/><img src="https://skillicons.dev/icons?i=sklearn,opencv,pytorch&theme=dark" alt="scikit-learn, OpenCV, PyTorch"/></p>
+<p align="center"><b>Embedded systems</b><br/><img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" alt="Raspberry Pi, Arduino"/></p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14342b,50:1f5a45,100:f5b81c&height=110&section=footer" alt=""/>
