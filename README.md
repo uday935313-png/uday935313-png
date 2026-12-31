@@ -112,8 +112,8 @@ class UdayKiran:
 
 ### 🧠 Tech stack
 
-<p align="center"><b>Backend and data</b><br/><img src="https://skillicons.dev/icons?i=py,fastapi,flask,postgres,sqlite,redis,docker,git&theme=dark" alt="Python, FastAPI, Flask, PostgreSQL, SQLite, Redis, Docker, Git"/></p>
-<p align="center"><b>Frontend</b><br/><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS"/></p>
+<p align="center"><b>Backend and data</b><br/><img src="https://skillicons.dev/icons?i=py,fastapi,flask,postgres,sqlite,docker,git&theme=dark" alt="Python, FastAPI, Flask, PostgreSQL, SQLite, Docker, Git"/></p>
+<p align="center"><b>Frontend</b><br/><img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React"/></p>
 <p align="center"><b>Data science and computer vision</b><br/><img src="https://skillicons.dev/icons?i=sklearn,opencv,pytorch&theme=dark" alt="scikit-learn, OpenCV, PyTorch"/></p>
 <p align="center"><b>Embedded systems</b><br/><img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" alt="Raspberry Pi, Arduino"/></p>
 
