@@ -19,7 +19,7 @@
 
 ```python
 class UdayKiran:
-    education  = "B.E. Computer Science, RNS Institute of Technology, Bengaluru (2023 - present)"
+    education  = "B.E. AI and Data Science, RNS Institute of Technology, Bengaluru (2023 - present)"
     experience = "AI Intern, Vaayun Drone Technologies (Feb - May 2026)"
     works_on   = ["Computer vision", "Machine learning", "Backend APIs"]
     hardware   = ["Raspberry Pi", "Arduino Uno", "Drones"]
