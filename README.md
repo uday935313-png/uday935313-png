@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm M R Uday Kiran</h1>
 
-<p align="center">I build computer vision projects, from the camera to the web page.</p>
+<p align="center">I build computer vision and data science projects, from the data to the web page.</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,flask,opencv,ts,react,nextjs,tailwind,sqlite,raspberrypi,git&perline=10" alt="Python, Flask, OpenCV, TypeScript, React, Next.js, Tailwind CSS, SQLite, Raspberry Pi, Git">
+  <img src="https://skillicons.dev/icons?i=py,flask,opencv,sklearn,ts,react,nextjs,tailwind,sqlite,raspberrypi,git&perline=11" alt="Python, Flask, OpenCV, scikit-learn, TypeScript, React, Next.js, Tailwind CSS, SQLite, Raspberry Pi, Git">
 </p>
 
 ## Projects
@@ -13,17 +13,24 @@ A drone inspection website for solar panels, with a YOLOv8 model for bird droppi
 
 `Next.js` `TypeScript` `Flask` `YOLOv8` `OpenCV`
 
-### Solar Panel Monitor
-A Raspberry Pi and an RGB camera check whether solar panels are clean or dirty. The website shows the latest photo,
-result and history of every panel.
+### Solar Panel Inspection
+A camera and a Raspberry Pi check whether solar panels are clean or dirty, and a website shows every panel. A second
+model looks for damage in uploaded photos.
 
-`Python` `Flask` `SQLite` `YOLO` `Raspberry Pi`
+`Next.js` `TypeScript` `Flask` `SQLite` `YOLO` `Raspberry Pi`
+
+### Tumour Classifier
+A learning project about the whole path of machine learning: comparing models, avoiding data leakage, choosing a
+threshold, and an app to try the model.
+
+`Python` `pandas` `scikit-learn` `Streamlit`
 
 ## What I work with
 
 | Area | Tools |
 |---|---|
 | Computer vision | YOLO, OpenCV |
+| Data science | pandas, scikit-learn, Matplotlib, Streamlit |
 | Backend | Python, Flask, SQLite |
 | Frontend | TypeScript, React, Next.js, Tailwind CSS |
 | Hardware | Raspberry Pi, RGB camera |
