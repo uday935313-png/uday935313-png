@@ -13,13 +13,13 @@ A drone inspection website for solar panels, with a YOLOv8 model for bird droppi
 
 `Next.js` `TypeScript` `Flask` `YOLOv8` `OpenCV`
 
-### Solar Panel Inspection
+### [Solar Panel Inspection](https://github.com/uday935313-png/solar-inspection)
 A camera and a Raspberry Pi check whether solar panels are clean or dirty, and a website shows every panel. A second
 model looks for damage in uploaded photos.
 
 `Next.js` `TypeScript` `Flask` `SQLite` `YOLO` `Raspberry Pi`
 
-### Tumour Classifier
+### [Tumour Classifier](https://github.com/uday935313-png/tumour-classifier)
 A learning project about the whole path of machine learning: comparing models, avoiding data leakage, choosing a
 threshold, and an app to try the model.
 
