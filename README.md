@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://uday935313-png.github.io"><img src="https://img.shields.io/badge/Portfolio-14342b?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
   <a href="https://github.com/uday935313-png?tab=repositories"><img src="https://img.shields.io/badge/All_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="All projects"/></a>
-  <a href="https://www.linkedin.com/in/uday-kiran-5697543a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/uday-kiran-5697543a3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:uday935313@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
